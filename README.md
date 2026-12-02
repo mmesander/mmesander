@@ -9,12 +9,12 @@ In 2023 I completed the [Full Stack Developer](https://www.novi.nl/full-stack-de
 #### Front-end
 [![My Skills](https://skillicons.dev/icons?i=webstorm,html,css,js,nodejs,figma,react)](https://skillicons.dev)
 
-Final project: [The Movie App](https://github.com/mmesander/eindopdracht-frontend-the-movie-app), graded **9/10**.
+Final project: [The Movie App](https://github.com/mmesander/eindopdracht-frontend-the-movie-app), graded **90/100**.
 
 #### Back-end
 [![My Skills](https://skillicons.dev/icons?i=idea,github,java,maven,spring,postman,postgres)](https://skillicons.dev)
 
-Final project: [Revitalized Webshop](https://github.com/mmesander/revitalized-webshop), graded **9.2/10**.
+Final project: [Revitalized Webshop](https://github.com/mmesander/revitalized-webshop), graded **92/100**.
 
 ## Contact
 Would you like to connect? Feel free to send me a message on [LinkedIn](https://www.linkedin.com/in/mark-mesander/).
